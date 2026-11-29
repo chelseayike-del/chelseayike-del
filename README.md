@@ -1,16 +1,39 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**chelseayike-del/chelseayike-del** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Chelsea's Lab
 
-Here are some ideas to get you started:
+### Imagine. Build. Explore.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Computer Engineering @ RWTH Aachen University
+
+*Learning by building, one project at a time.*
+
+</div>
+
+---
+
+## ✦ About Me
+
+A curious engineering student exploring robotics, embodied AI, and creative engineering.
+
+I'm passionate about building intelligent and interactive systems that bring technology and imagination together.
+
+## ✦ Tech Stack
+
+![Skills](https://skillicons.dev/icons?i=c,cpp,js,git,github,vscode&theme=light)
+
+Currently learning and working with STM32 and embedded systems.
+
+## ✦ Featured Projects
+
+| Project | Description | Status |
+| :--- | :--- | :--- |
+| 001 — A Christmas Spell | Interactive 3D Christmas experience | In development |
+
+---
+
+<div align="center">
+
+*Stay curious. Keep building.*
+
+</div>
