@@ -4,7 +4,7 @@
 
 ### Imagine. Build. Explore.
 
-Computer Engineering @ RWTH Aachen University
+Computer Engineering Student
 
 *Learning by building, one project at a time.*
 
